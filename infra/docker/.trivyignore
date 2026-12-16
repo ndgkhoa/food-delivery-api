@@ -1,12 +1,4 @@
 # Runtime image
 
-# OpenSSL (Debian libssl3).
-CVE-2026-31789
-CVE-2026-28387
-CVE-2026-28388
-CVE-2026-28389
-CVE-2026-28390
-CVE-2026-45447
-
-# Temporal dependency (quinn-proto).
-GHSA-4w2j-m93h-cj5j
+# Transitive dependency via minio (fix breaks query-string 7).
+CVE-2026-118664

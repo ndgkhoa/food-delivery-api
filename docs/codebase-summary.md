@@ -340,7 +340,7 @@ apps/order-e2e/          Saga orchestration e2e tests
 
 ### `infra/docker/Dockerfile`
 - **Build:** Multi-stage (builder → deps → runtime)
-- **Runtime Image:** gcr.io/distroless/nodejs24-debian12:nonroot
+- **Runtime Image:** gcr.io/distroless/nodejs24-debian13:nonroot
 - **Entrypoint:** `launcher.js` (selects service via APP env var)
 
 ### `infra/nginx/`

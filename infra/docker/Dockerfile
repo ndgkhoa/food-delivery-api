@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.7
 
 ARG NODE_IMAGE=node:24.14-slim
-ARG RUNTIME_IMAGE=gcr.io/distroless/nodejs24-debian12:nonroot
+ARG RUNTIME_IMAGE=gcr.io/distroless/nodejs24-debian13:nonroot
 
 FROM ${NODE_IMAGE} AS builder
 
@@ -35,6 +35,7 @@ RUN rm -f ./workflows/*.spec.* ./workflows/*.test.*
 
 RUN node -e "const fs=require('fs');const deps={};for(const a of fs.readdirSync('dist/apps')){const p=JSON.parse(fs.readFileSync('dist/apps/'+a+'/package.json'));Object.assign(deps,p.dependencies||{});}deps['pg']='8.22.0';const out={name:'food-delivery-api',version:'0.0.0',dependencies:deps,overrides:{'js-yaml@>=5.0.0 <5.2.2':'5.2.3'}};fs.writeFileSync('package.json',JSON.stringify(out,null,2));" \
     && npm install --omit=dev --no-audit --no-fund \
+    && rm -rf node_modules/tar node_modules/@mapbox/node-pre-gyp \
     && npm cache clean --force
 
 FROM ${RUNTIME_IMAGE} AS runtime
