@@ -4,7 +4,7 @@
 
 **food-delivery-api** is a production-grade food delivery backend platform designed to serve a real-world, multi-tenant marketplace where customers order food, restaurants manage operations, drivers perform delivery, and admins oversee the system. Built on **NestJS 11** within an **Nx monorepo**, the platform prioritizes reliability, scalability, and operational visibility through event-driven architecture, distributed transactions with compensation, and comprehensive observability.
 
-**Version:** 1.2.2 · **License:** MIT · **Repository:** github.com/ndgkhoa/food-delivery-api
+**Version:** 1.3.0 · **License:** MIT · **Repository:** github.com/ndgkhoa/food-delivery-api
 
 ## Core Personas
 
@@ -183,8 +183,9 @@
 
 ## Roadmap Status
 
-- **v1.2.2** (Current): All 13 services, full saga orchestration, observability, k8s, cosign signing
-- **v1.3.0** (Planned): Multi-region deployment, cross-tenant analytics, SMS/push providers
+- **v1.3.0** (Current): Demo-data seeder, ClickHouse port fix, transitive CVE patches
+- **v1.2.2**: All 13 services, full saga orchestration, observability, k8s, cosign signing
+- **Next minor release** (Backlog): Multi-region deployment, cross-tenant analytics, SMS/push providers
 - **v2.0.0** (Backlog): Real-time notifications (WebSocket unified hub), recommendation engine, audit trail
 
 ## References
