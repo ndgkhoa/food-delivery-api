@@ -393,7 +393,7 @@ bruno/
 
 ## CI/CD Workflows (`.github/workflows/`)
 
-### `ci.yml` (on PR + push develop/main)
+### `ci.yml` (on PR to develop/main + push main)
 - Nx affected: lint, test, build
 - Biome: format check
 - dependency-cruiser: boundary validation
