@@ -2,13 +2,22 @@
 
 Living document tracking completed work, current phase, and planned features.
 
-**Current Version:** 1.2.2 (Stable)  
-**Last Updated:** August 2025  
+**Current Version:** 1.3.0 (Stable)  
+**Last Updated:** December 2026  
 **Status:** Feature-complete core platform; focus on scale & operational hardening
 
-## Version 1.2.2 (Current — Stable)
+## Version 1.3.0 (Current — Stable)
 
-**Release Date:** August 2025  
+**Release Date:** August 2026  
+**Status:** ✅ COMPLETE
+
+- ✅ Demo-data seeder with edge-case scenarios
+- ✅ ClickHouse native port moved to 9009 to avoid the MinIO clash
+- ✅ Patched fast-uri and brace-expansion transitive CVEs
+
+## Version 1.2.2
+
+**Release Date:** August 2026  
 **Status:** ✅ COMPLETE
 
 All 13 microservices fully operational; production-ready event-driven architecture with saga orchestration, observability, and Kubernetes deployment.
@@ -70,7 +79,6 @@ All 13 microservices fully operational; production-ready event-driven architectu
 - ✅ Commitlint (conventional commits + scope validation)
 
 #### Developer Experience
-- ✅ CLI seeder (demo data, edge cases)
 - ✅ Bruno HTTP collection (one folder per service)
 - ✅ Scalar API reference (/api/v1/reference)
 - ✅ Hot reload (pnpm dev)
@@ -86,10 +94,9 @@ All 13 microservices fully operational; production-ready event-driven architectu
 - **Audit trail not queryable** — Logging only; no queryable audit log service
 - **No SPA included** — Documentation points to Bruno HTTP collection for testing
 
-## Version 1.3.0 (Planned — Q4 2025)
+## Next Minor Release (Backlog)
 
-**Target Date:** October–December 2025  
-**Status:** 🔄 IN BACKLOG
+**Status:** 📋 BACKLOG — unscheduled
 
 Focus: Multi-region support, external integrations, analytics enhancements.
 
@@ -126,7 +133,7 @@ Focus: Multi-region support, external integrations, analytics enhancements.
 - [ ] Cost monitoring dashboard (resource usage tracking)
 - [ ] Performance SLA dashboard (p50/p95/p99 latencies)
 
-### Success Criteria for v1.3.0
+### Success Criteria for the Next Minor Release
 
 - Multi-region failover completes in < 30 seconds
 - Real payment provider handles 100+ txn/sec without timeout
@@ -134,10 +141,9 @@ Focus: Multi-region support, external integrations, analytics enhancements.
 - Analytics queries return in < 2 seconds (p99) with 7-day retention
 - Zero unplanned downtime in staging for 30 days
 
-## Version 2.0.0 (Backlog — 2026 and beyond)
+## Version 2.0.0 (Backlog)
 
-**Target Date:** 2026 Q1+  
-**Status:** 📋 BACKLOG
+**Status:** 📋 BACKLOG — unscheduled
 
 Major feature releases; breaking changes permitted.
 
@@ -205,7 +211,7 @@ Major feature releases; breaking changes permitted.
 
 ## Metrics & Success Indicators
 
-### Current State (v1.2.2)
+### Baseline (v1.2.2)
 
 | Metric | Target | Actual | Status |
 |--------|--------|--------|--------|
@@ -218,7 +224,7 @@ Major feature releases; breaking changes permitted.
 | **Image Scan Pass Rate** | 100% | 100% | ✅ |
 | **Deployment Frequency** | Weekly+ | 2–3/week | ✅ |
 
-### Target for v1.3.0
+### Target for the Next Minor Release
 
 | Metric | Target | Notes |
 |--------|--------|-------|
