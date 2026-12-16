@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.3.1](https://github.com/ndgkhoa/food-delivery-api/compare/v1.3.0...v1.3.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **infra:** clear the vulnerabilities blocking the runtime image ([e827163](https://github.com/ndgkhoa/food-delivery-api/commit/e82716332c241838a013c1458379bedd357cce9b))
+* **infra:** clear the vulnerabilities blocking the runtime image ([97edc85](https://github.com/ndgkhoa/food-delivery-api/commit/97edc854475bbda0d7c6c212048aaf403513a404))
+* **infra:** clear the vulnerabilities blocking the runtime image ([63ed77f](https://github.com/ndgkhoa/food-delivery-api/commit/63ed77fd9eb05ee6cddd9df02e2329fbce6c7339))
+* **infra:** replace the withdrawn MinIO image with Silo ([56acca0](https://github.com/ndgkhoa/food-delivery-api/commit/56acca0a5a161bc846ca83d6501bfaddef4331fe))
+
 ## [1.3.0](https://github.com/ndgkhoa/food-delivery-api/compare/v1.2.2...v1.3.0) (2026-08-05)
 
 
