@@ -382,9 +382,9 @@ kubectl apply -k infra/k8s/overlays/prod/
 
 Located in `.github/workflows/`:
 
-#### `ci.yml` (on PR + push develop/main)
+#### `ci.yml` (on PR to develop/main + push main)
 
-Runs on every PR and push to `develop` or `main`:
+Runs on every PR into `develop` or `main`, and on push to `main`:
 
 ```yaml
 name: CI
