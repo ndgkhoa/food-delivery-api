@@ -97,7 +97,7 @@
     "@types/node": "^22.0.0",
     "@types/opossum": "8.1.9",
     "@types/pg": "^8.20.3",
-    "@types/supertest": "^6.0.2",
+    "@types/supertest": "^7.0.0",
     "dependency-cruiser": "18.1.0",
     "dotenv": "^17.4.2",
     "jest": "~30.3.0",
